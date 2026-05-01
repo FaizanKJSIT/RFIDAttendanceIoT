@@ -10,8 +10,8 @@ LiquidCrystal_I2C lcd(0x27, 16, 2);
 
 // ─── Config ──────────────────────────────────────────────────────────────────
 const char* GScriptId = "AKfycbwBkbsZphL20pgTHMqB9pHGrXRKQu5m1h_qw1TvNTFiX7fUYtmKSJsoCbX-Pe76u_g";
-const char* ssid      = "Redmi Note 12";
-const char* password  = "#Revlis786";
+const char* ssid      = "";
+const char* password  = "";
 const char* host      = "script.google.com";
 const int   httpsPort = 443;
 
